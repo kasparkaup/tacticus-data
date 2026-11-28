@@ -1424,7 +1424,7 @@
             "rarity": "Epic"
           }
         ],
-        "shards": 44,
+        "shards": 49,
         "mythicShards": 0
       },
       {
@@ -4547,9 +4547,9 @@
         "faction": "BloodAngels",
         "grandAlliance": "Imperial",
         "progressionIndex": 14,
-        "xp": 1944869,
+        "xp": 2007369,
         "xpLevel": 48,
-        "rank": 15,
+        "rank": 16,
         "abilities": [
           {
             "id": "LightOfSanguinius",
@@ -4560,13 +4560,7 @@
             "level": 48
           }
         ],
-        "upgrades": [
-          0,
-          1,
-          2,
-          3,
-          4
-        ],
+        "upgrades": [],
         "items": [
           {
             "slotId": "Slot1",
@@ -6882,11 +6876,6 @@
           "amount": 16
         },
         {
-          "id": "upgArmU009",
-          "name": "Blessed Tasset Plate",
-          "amount": 2
-        },
-        {
           "id": "upgArmU007",
           "name": "Mutation: Scaly Skin",
           "amount": 5
@@ -7102,11 +7091,6 @@
           "amount": 5
         },
         {
-          "id": "upgArmR012C",
-          "name": "Impressive Armor Trim",
-          "amount": 2
-        },
-        {
           "id": "upgHpE015",
           "name": "Weathering",
           "amount": 2
@@ -7142,11 +7126,6 @@
           "amount": 3
         },
         {
-          "id": "upgHpC013",
-          "name": "Chip Damage",
-          "amount": 2
-        },
-        {
           "id": "upgHpC010",
           "name": "Mutation: Warped Muscles",
           "amount": 11
@@ -7169,7 +7148,7 @@
         {
           "id": "upgArmE010",
           "name": "Unyielding Rivets",
-          "amount": 6
+          "amount": 1
         },
         {
           "id": "upgHpL099",
@@ -7676,7 +7655,7 @@
         {
           "id": "worldExecutions",
           "name": "Tarvakh Shards",
-          "amount": 44
+          "amount": 49
         },
         {
           "id": "templAggressor",
@@ -8001,11 +7980,6 @@
           "id": "xpEpic",
           "rarity": "Epic",
           "amount": 8
-        },
-        {
-          "id": "xpMythic",
-          "rarity": "Mythic",
-          "amount": 1
         },
         {
           "id": "xpLegendary",
@@ -13130,8 +13104,8 @@
             },
             {
               "battleIndex": 21,
-              "attemptsLeft": 6,
-              "attemptsUsed": 4
+              "attemptsLeft": 3,
+              "attemptsUsed": 7
             },
             {
               "battleIndex": 22,
@@ -13252,8 +13226,8 @@
             },
             {
               "battleIndex": 10,
-              "attemptsLeft": 5,
-              "attemptsUsed": 5
+              "attemptsLeft": 2,
+              "attemptsUsed": 8
             },
             {
               "battleIndex": 11,
@@ -13300,9 +13274,9 @@
       ],
       "arena": {
         "tokens": {
-          "current": 11,
+          "current": 12,
           "max": 15,
-          "nextTokenInSeconds": 9076,
+          "nextTokenInSeconds": 9060,
           "regenDelayInSeconds": 9600
         }
       },
@@ -13310,13 +13284,13 @@
         "tokens": {
           "current": 1,
           "max": 3,
-          "nextTokenInSeconds": 14554,
+          "nextTokenInSeconds": 4938,
           "regenDelayInSeconds": 43200
         },
         "bombTokens": {
           "current": 0,
           "max": 1,
-          "nextTokenInSeconds": 36152,
+          "nextTokenInSeconds": 26535,
           "regenDelayInSeconds": 64800
         }
       },
@@ -13324,7 +13298,7 @@
         "tokens": {
           "current": 0,
           "max": 3,
-          "nextTokenInSeconds": 27277,
+          "nextTokenInSeconds": 17661,
           "regenDelayInSeconds": 57600
         }
       },
@@ -13332,7 +13306,7 @@
         "tokens": {
           "current": 0,
           "max": 2,
-          "nextTokenInSeconds": 13082,
+          "nextTokenInSeconds": 3466,
           "regenDelayInSeconds": 43200
         }
       },
@@ -24858,7 +24832,7 @@
   "metaData": {
     "configHash": "e6910eb4eec9d18e082d5c83783e32c4",
     "apiKeyExpiresOn": null,
-    "lastUpdatedOn": 1795870746,
+    "lastUpdatedOn": 1795880362,
     "scopes": [
       "Player"
     ]
