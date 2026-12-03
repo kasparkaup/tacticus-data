@@ -613,3 +613,127 @@ date,unit_id,name,faction,grand_alliance,progression_index,rank,xp,xp_level,shar
 2026-12-01,lostaFearmonger,Daras,TheLostAndTheDamned,Chaos,7,6,3500,17,0,0,ProclivityForMurder,17,TerrorchemPoison,17,,,1,3
 2026-12-01,votanChampion,Kimm,LeaguesOfVotann,Xenos,9,5,3420,17,6,0,MassDriverAccelerator,8,ModifiedExoarmour,8,,,5,3
 2026-12-01,eldarLhykhis,Lhykhis,Aeldari,Xenos,12,1,4360,18,0,0,EmpyricAmbush,9,WhisperingWeb,9,,,3,3
+2026-12-03,ultraTigurius,Tigurius,Ultramarines,Imperial,10,9,19925,26,81,0,StormOfWrath,26,PsychicFortress,26,,,0,3
+2026-12-03,ultraInceptorSgt,Bellator,Ultramarines,Imperial,16,17,2746419,50,0,8,DeathFromAbove,50,ShockAssault,50,,,0,3
+2026-12-03,ultraEliminatorSgt,Certus,Ultramarines,Imperial,11,11,149581,33,50,0,MortisRound,33,CamoCloak,33,,,0,3
+2026-12-03,adeptRetributor,Vindicta,Sisterhood,Imperial,10,12,210287,35,40,0,ArmoriumCherub,35,FireOfAbsolution,35,,,0,3
+2026-12-03,ultraApothecary,Incisus,Ultramarines,Imperial,12,12,219986,35,81,0,CombatRestoratives,35,Narthecium,35,,,0,3
+2026-12-03,necroDestroyer,Imospekh,Necrons,Xenos,11,12,205085,35,31,0,MultiThreatEliminator,35,InescapableDeath,35,,,0,3
+2026-12-03,necroWarden,Makhotep,Necrons,Xenos,11,11,97656,32,171,0,AdaptiveStrategy,26,RelentlessMarch,26,,,0,3
+2026-12-03,eldarRanger,Calandis,Aeldari,Xenos,12,12,236182,35,146,0,FireAndReposition,35,WireweaveNet,35,,,0,3
+2026-12-03,spaceWulfen,Ulf,SpaceWolves,Imperial,10,6,3703,17,62,0,GreatFrostAxe,8,SavageKiller,8,,,2,3
+2026-12-03,deathBlightlord,Maladus,DeathGuard,Chaos,16,17,2530023,50,2,0,FlailSwing,48,HazeOfCorruption,49,,,0,3
+2026-12-03,necroSpyder,Aleph-Null,Necrons,Xenos,16,17,2572020,50,0,0,ScarabHive,50,FabricatorClawArray,50,,,0,3
+2026-12-03,bloodIntercessor,Mataneo,BloodAngels,Imperial,12,12,248608,35,103,0,HammerOfWrath,35,AggressiveOnslaught,35,,,1,3
+2026-12-03,tyranWingedPrime,Winged Prime,Tyranids,Xenos,7,9,20416,26,29,0,AlphaWarrior,26,SynapticLinchpin,26,,,0,3
+2026-12-03,tauCrisis,Re'vas,Tau,Xenos,12,12,246210,35,22,0,EarlyWarningOverride,35,CyclicIonBlaster,35,,,0,3
+2026-12-03,blackTerminator,Angrax,BlackLegion,Chaos,13,13,480032,39,307,0,BringerOfDespair,38,HatefulAssault,38,,,0,3
+2026-12-03,admecDestroyer,Sy-gex,AdeptusMechanicus,Imperial,9,6,26308,27,42,0,SentinelDirectives,26,HeavyGravCannon,26,,,3,3
+2026-12-03,blackHaarken,Haarken,BlackLegion,Chaos,13,12,450888,38,485,0,HeraldOfTheApocalypse,38,HeadClaimer,38,,,1,3
+2026-12-03,astraOrdnanceBattery,Malleus Rocket Launcher,AstraMilitarum,Imperial,11,0,0,1,456,0,MalleusRocketLauncher,1,ForwardSpotter,1,OnMyPosition,0,0,0
+2026-12-03,eldarAutarch,Aethana,Aeldari,Xenos,16,15,1423193,45,0,0,Loki_SwoopingHawk,45,PathOfCommand,45,,,0,3
+2026-12-03,blackForgefiend,Forgefiend,BlackLegion,Chaos,12,0,0,1,99,0,HadesAutocannons,2,DaemonicOrdnance,34,ContemptuousDisregard,0,0,0
+2026-12-03,orksKillaKan,Snappawrecka,Orks,Xenos,15,12,314349,37,4,0,DakkaDakkaDakka,36,PowerTrip,36,,,0,3
+2026-12-03,orksBigMek,Gibbascrapz,Orks,Xenos,15,12,321057,37,0,4,GrotTank,37,KustomForceFieldReworked,37,,,0,3
+2026-12-03,darkaAzrael,Azrael,DarkAngels,Imperial,11,6,8280,22,223,0,DarkTalonStrike,8,MasterfulTactician,8,,,2,3
+2026-12-03,orksRuntherd,Snotflogga,Orks,Xenos,16,15,1537300,46,0,26,GetEmRuntz,46,SquigHound,46,,,1,3
+2026-12-03,blackPossession,Archimatos,BlackLegion,Chaos,16,17,2598939,50,0,0,Incursion,50,Possession,50,,,0,3
+2026-12-03,genesMagus,Xybia,Genestealers,Xenos,11,9,38348,28,109,0,MindControl,18,SpiritualLeader,26,,,2,3
+2026-12-03,tyranTyrantGuard,Tyrant Guard,Tyranids,Xenos,11,9,35114,28,121,0,CrushingClaws,26,GuardianOrganism,26,,,2,3
+2026-12-03,necroPlasmancer,Thutmose,Necrons,Xenos,9,10,96890,32,16,0,HarbingerOfDestruction,32,LivingLightning,32,,,3,3
+2026-12-03,eldarFarseer,Eldryon,Aeldari,Xenos,16,17,2667980,50,0,0,Executioner,50,Doom,50,,,0,3
+2026-12-03,worldTerminator,Wrask,WorldEaters,Chaos,11,9,208598,35,3,0,BloodyFury,35,WrathfulDevotion,35,,,2,3
+2026-12-03,worldExecutions,Tarvakh,WorldEaters,Chaos,11,9,34574,28,49,0,MurderousSwing,26,TrophyTaker,26,,,2,3
+2026-12-03,adeptHospitaller,Isabella,Sisterhood,Imperial,15,17,2499837,50,0,4,RitesOfRestoration,50,MedicusMinistorum,50,,,0,3
+2026-12-03,thousTzaangor,Yazaghor,ThousandSons,Chaos,12,12,292625,36,19,0,SorcerousFacade,36,RealityUnbound,36,,,1,3
+2026-12-03,orksWarboss,Gulgortz,Orks,Xenos,16,17,2898803,51,0,0,Waaagh,50,LightImUp,50,,,0,3
+2026-12-03,necroOverlord,Anuphet,Necrons,Xenos,12,12,866934,42,92,0,ResurrectionOrb,42,MyWillBeDoneOverlord,42,,,0,3
+2026-12-03,templSwordBrother,Godswyl,BlackTemplars,Imperial,12,12,345850,37,197,0,ThunderousAssault,36,ChampionOfTheFeast,36,,,0,3
+2026-12-03,darkaCompanion,Forcas,DarkAngels,Imperial,11,12,218588,35,283,0,CalibaniteGreatsword,35,EnmityForTheUnworthy,35,,,0,3
+2026-12-03,ultraDreadnought,Galatian,Ultramarines,Imperial,11,0,0,1,146,0,DutyEternal,1,MacroPlasmaIncinerator,3,WisdomOfTheAncients,0,0,0
+2026-12-03,astraPrimarisPsy,Sibyll,AstraMilitarum,Imperial,9,12,204022,35,33,0,PsychicMaelstrom,35,Nightshroud,35,,,0,3
+2026-12-03,deathTyphus,Typhus,DeathGuard,Chaos,13,12,341281,37,168,0,PlagueWind,37,DestroyerHive,37,,,0,3
+2026-12-03,deathCrawler,Plagueburst Crawler,DeathGuard,Chaos,11,0,0,1,249,0,EntropyCannons,6,PlagueburstMortar,22,BlightedLand,0,0,0
+2026-12-03,adeptCanoness,Roswitha,Sisterhood,Imperial,10,9,23929,26,74,0,BrazierOfHolyFire,26,CondemnorStake,26,,,0,3
+2026-12-03,deathRotbone,Nauseous,DeathGuard,Chaos,15,17,2566996,50,0,4,RevitalizingMalignancy,50,TaintedNarthecium,50,,,0,3
+2026-12-03,darkaTerminator,Baraqiel,DarkAngels,Imperial,9,6,16143,25,52,0,PlasmaCannon,20,Deathwing,17,,,3,3
+2026-12-03,genesKelermorph,Judh,Genestealers,Xenos,11,9,44871,29,7,0,HeroicFusillade,26,HypersensoryAbilities,26,,,3,3
+2026-12-03,tyranNeurothrope,Neurothrope,Tyranids,Xenos,16,17,2708361,50,0,1,SpiritLeech,50,Neuroparasite,50,,,0,3
+2026-12-03,templAggressor,Burchard,BlackTemplars,Imperial,11,12,211315,35,54,0,FragstormGrenadeLauncher,35,Boltstorm,35,,,0,3
+2026-12-03,thousTerminator,Toth,ThousandSons,Chaos,11,9,88663,31,37,0,HellfyreMissileRack,31,TimeFlux,31,,,3,3
+2026-12-03,custoVexilusPraetor,Aesoth,Custodes,Imperial,11,6,8391,22,166,0,VexillaMagnifica,20,StandVigil,20,,,3,3
+2026-12-03,bloodDeathCompany,Lucien,BloodAngels,Imperial,12,12,306840,36,146,0,BlackRage,36,VisionsOfHeresy,36,,,1,3
+2026-12-03,templAncient,Thoread,BlackTemplars,Imperial,10,9,53722,29,51,0,UnbreakableDuty,27,AstartesBanner,29,,,1,3
+2026-12-03,thousInfernalMaster,Abraxas,ThousandSons,Chaos,15,17,2593018,50,0,13,MasterOfTheTutelaries,50,InfernalPacts,50,,,0,3
+2026-12-03,tyranBiovore,Biovore,Tyranids,Xenos,11,0,0,1,197,0,BioMinefield,16,SporeMineLauncher,3,HyperCorrosiveAcid,0,0,0
+2026-12-03,astraBullgryn,Kut,AstraMilitarum,Imperial,10,11,203301,35,38,0,FragBomb,35,AvalancheOfMuscle,35,,,2,3
+2026-12-03,astraOrdnance,Thaddeus,AstraMilitarum,Imperial,10,12,206532,35,69,0,BasiliskBarrage,35,SpotterReworked,35,,,0,3
+2026-12-03,darkaAsmodai,Asmodai,DarkAngels,Imperial,10,6,6728,21,70,0,ExemplarOfHate,8,FearedInterrogator,8,,,3,3
+2026-12-03,deathPutrifier,Pestillian,DeathGuard,Chaos,10,12,203804,35,26,0,FoulInfusion,35,ExplosiveMaladies,35,,,0,3
+2026-12-03,deathBlightbringer,Corrodius,DeathGuard,Chaos,9,12,201340,35,53,0,Poxwalkers,35,CursedPlagueBell,35,,,0,3
+2026-12-03,ultraCalgar,Calgar,Ultramarines,Imperial,13,6,25303,27,435,0,GauntletsOfUltramar,26,RitesOfBattle,26,,,2,3
+2026-12-03,custoAtlacoya,Atlacoya,Custodes,Imperial,11,6,8637,22,279,0,TalonsOfTheEmperor,8,DaughterOfTheAbyss,8,,,3,3
+2026-12-03,tauMarksman,Sho'syl,Tau,Xenos,12,12,245801,35,50,0,SeekerMissileFrequencyLock,35,MV71SniperDroneSquad,35,,,0,3
+2026-12-03,adeptExorcist,Exorcist,Sisterhood,Imperial,8,0,0,1,147,0,ThriceBlessedConflagration,1,DevastatingRefrain,1,ShieldOfFaith,0,0,0
+2026-12-03,tauDarkstrider,Darkstrider,Tau,Xenos,10,6,5366,19,22,0,FightingRetreat,17,StructuralAnalyser,17,,,2,3
+2026-12-03,custoBladeChampion,Kariyan,Custodes,Imperial,12,12,239213,35,45,0,MartialInspiration,35,LegacyOfCombat,35,,,1,3
+2026-12-03,admecMarshall,Tan Gi'da,AdeptusMechanicus,Imperial,11,6,23455,26,39,0,DoctrinaImperatives,17,ControlEdict,26,,,4,3
+2026-12-03,emperNoiseMarine,Shiron,EmperorsChildren,Chaos,11,6,7203,21,90,0,ExcruciatingFrequencies,17,TerrifyingCrescendo,17,,,3,3
+2026-12-03,admecRuststalker,Exitor-Rho,AdeptusMechanicus,Imperial,8,6,9148,22,47,0,CordClaw,17,OptimizedGait,17,,,3,3
+2026-12-03,darkaHellblaster,Sarquael,DarkAngels,Imperial,6,6,12628,24,27,0,Supercharge,8,GrimRetribution,8,,,2,3
+2026-12-03,worldEightbound,Azkor,WorldEaters,Chaos,11,9,38556,28,41,0,OverwhelmingWrath,26,BeaconOfRage,26,,,2,3
+2026-12-03,genesBiophagus,Hollan,Genestealers,Xenos,9,12,203922,35,10,0,AberrantHypermorph,35,TwistedScience,35,,,0,3
+2026-12-03,worldJakhal,Macer,WorldEaters,Chaos,7,6,9643,22,29,0,JakhalStimms,17,Skullsmasher,17,,,3,3
+2026-12-03,admecManipulus,Actus,AdeptusMechanicus,Imperial,11,6,9026,22,98,0,DefendTheDivineWork,17,GalvanicField,17,,,3,3
+2026-12-03,blackObliterator,Volk,BlackLegion,Chaos,9,6,24662,26,43,0,FrenziedFiring,26,FleshmetalGuns,26,,,2,3
+2026-12-03,astraYarrick,Yarrick,AstraMilitarum,Imperial,9,6,14807,24,70,0,SendInTheNextWave,24,SummaryExecution,24,,,2,3
+2026-12-03,orksNob,Tanksmasha,Orks,Xenos,11,12,206110,35,295,0,UnstoppableMomentumReworked,35,SmashaEad,35,,,0,3
+2026-12-03,spaceHound,Tjark,SpaceWolves,Imperial,6,6,3403,17,24,0,GrapnelLauncher,8,HuntersBeyondDeath,8,,,2,3
+2026-12-03,tauBroadside,Tson'ji,Tau,Xenos,8,0,0,1,318,0,HeavyRailRifle,1,TwinSmartMissileSystem,1,ElectrochaffBackups,0,0,0
+2026-12-03,bloodSanguinary,Nicodemus,BloodAngels,Imperial,10,12,201117,35,62,0,BloodChalice,35,SanguinaryPriest,35,,,0,3
+2026-12-03,ultraTitus,Titus,Ultramarines,Imperial,12,12,283342,36,76,0,TacticalPrecision,36,FuelledByFury,36,,,1,3
+2026-12-03,genesPrimus,Isaak,Genestealers,Xenos,9,6,6050,20,8,0,CultDemagogue,17,DecoysAndMisdirection,17,,,3,3
+2026-12-03,emperKakophonist,Adamatar,EmperorsChildren,Chaos,11,6,19288,26,6,0,DoomSiren,26,ObsessiveAnnunciation,26,,,3,3
+2026-12-03,worldKharn,Kharn,WorldEaters,Chaos,14,12,1612605,46,436,0,KillMaimBurn,46,TheBetrayer,46,,,1,3
+2026-12-03,spaceRockfist,Arjac,SpaceWolves,Imperial,8,6,6801,21,27,0,Foehammer,8,AnvilShield,8,,,2,3
+2026-12-03,orksRukkatrukk,Rukkatrukk,Orks,Xenos,11,0,0,1,4,0,SquigLaunchas,1,SquigMine,1,MoreGitzOverEre,0,0,0
+2026-12-03,custoKyrus,Tyrith,Custodes,Imperial,10,6,14692,24,47,0,VigilanceEternal,8,UnwaveringSentinel,8,,,3,3
+2026-12-03,spaceBlackmane,Ragnar,SpaceWolves,Imperial,13,12,273406,36,5,0,WarHowl,35,SagaOfTheWarriorBorn,35,,,3,3
+2026-12-03,emperFlawlessBlade,Hascule,EmperorsChildren,Chaos,9,6,20658,26,61,0,DaemonicPatrons,26,EcstaticSlaughter,26,,,3,3
+2026-12-03,thousDaemonPrince,Z'Kar,ThousandSons,Chaos,11,0,0,1,122,0,AetherStride,1,InfernalCannon,1,CabalOfSorcerers,0,0,0
+2026-12-03,tyranParasite,Parasite of Mortrex,Tyranids,Xenos,10,6,7788,21,12,0,ItItches,8,BarbedOvipositor,8,,,3,3
+2026-12-03,bloodMephiston,Mephiston,BloodAngels,Imperial,16,17,2860597,51,0,2,TheQuickening,50,FuryOfTheAncients,50,,,0,3
+2026-12-03,spaceWolfPriest,Baldr,SpaceWolves,Imperial,11,6,9460,22,13,0,RitesOfMorkai,9,HealingBalms,8,,,3,3
+2026-12-03,emperLucius,Lucius,EmperorsChildren,Chaos,13,12,519693,39,77,0,LashOfTorment,39,ArmourOfShriekingSouls,39,,,1,3
+2026-12-03,astraDreir,Dreir,AstraMilitarum,Imperial,11,12,200964,35,3,0,LeadingTheCharge,35,ToughToKill,35,,,0,3
+2026-12-03,votanIronmaster,Vynn,LeaguesOfVotann,Xenos,11,6,6786,21,59,0,GravitonRifle,8,EcogSupport,8,,,3,3
+2026-12-03,darkaStormSpeeder,Storm Speeder,DarkAngels,Imperial,10,0,0,1,15,0,DeathOnTheWind,1,Hailstrike,13,MastersOfManoeuvre,0,0,0
+2026-12-03,genesPatriarch,The Patermine,Genestealers,Xenos,12,6,12939,24,89,0,MightFromBelow,17,CosmicHorror,17,,,3,3
+2026-12-03,votanUthar,Uthar,LeaguesOfVotann,Xenos,14,6,5580,19,50,0,AncestralFortune,8,GrimEfficiency,8,,,2,3
+2026-12-03,emperExultant,Laviscus,EmperorsChildren,Chaos,11,6,20751,26,53,0,EuphoricStrikes,26,RefusalToBeOutdone,26,,,2,3
+2026-12-03,votanMemnyr,Ammuk,LeaguesOfVotann,Xenos,10,6,8204,22,41,0,IronkinSteeljack,17,PredictiveGuidance,8,,,2,3
+2026-12-03,bloodDante,Dante,BloodAngels,Imperial,15,16,2485482,50,0,12,LightOfSanguinius,50,LordOfTheHost,50,,,4,3
+2026-12-03,votanBeserk,Havyr,LeaguesOfVotann,Xenos,8,6,6810,21,84,0,AugmentedAssault,17,FuryFromTheDelve,17,,,1,3
+2026-12-03,admecDominus,Vitruvius,AdeptusMechanicus,Imperial,12,6,9559,22,114,0,RadBombardment,17,MasterAnnihilator,17,,,3,3
+2026-12-03,custoTrajann,Trajann,Custodes,Imperial,12,6,7514,21,208,0,MomentShackle,21,LegendaryCommander,21,,,3,3
+2026-12-03,necroChronomancer,Thothmek,Necrons,Xenos,9,6,25829,27,35,0,Chronometron,27,TimesplinterMantle,27,,,3,3
+2026-12-03,necroReanimator,Reanimator,Necrons,Xenos,11,0,0,1,220,0,ReanimationBeam,1,NanoscarabRepairProtocols,10,GuardianConstruct,0,0,0
+2026-12-03,tauFarsight,Farsight,Tau,Xenos,13,6,6306,20,50,0,ExemplarOfTheMontka,17,WayOfTheShortBlade,17,,,2,3
+2026-12-03,bloodTerminator,Cezare,BloodAngels,Imperial,10,9,66642,30,36,0,SavageEchoes,30,RedRampage,30,,,2,3
+2026-12-03,adeptMorvenn,Morvenn Vahl,Sisterhood,Imperial,12,6,5369,19,65,0,SanctorumMissile,19,RighteousRepugnance,19,,,2,3
+2026-12-03,tauAunShi,Aun'Shi,Tau,Xenos,12,6,5898,20,68,0,InspiredToGreatness,16,SereneUnifier,8,,,1,3
+2026-12-03,astarCyrus,Cyrus,AdeptusAstartes,Imperial,10,6,10911,23,69,0,StrikeFromTheShadows,17,HaywireMine,17,,,3,3
+2026-12-03,thousSekhetar,Sekhetar Robot,ThousandSons,Chaos,9,6,9389,22,39,0,HeavyWarpFlamer,17,PropheticSentinel,17,,,0,3
+2026-12-03,spaceStormcaller,Njal,SpaceWolves,Imperial,10,6,7649,21,23,0,Stormcaller,8,LordOfTempests,8,,,1,3
+2026-12-03,thousSorcerer,Thaumachus,ThousandSons,Chaos,9,6,9110,22,63,0,AttemptedPossession,17,ArcaneShield,17,,,1,3
+2026-12-03,tyranDeathleaper,Deathleaper,Tyranids,Xenos,10,6,5386,19,2,0,FearOfTheUnseen,8,FeederTendrils,8,,,3,3
+2026-12-03,astarLysander,Lysander,AdeptusAstartes,Imperial,12,6,4225,18,10,0,TitanhammerSquad,8,IconOfObstinacy,8,,,1,3
+2026-12-03,astarEradicator,Nubari,AdeptusAstartes,Imperial,10,6,6571,20,36,0,TotalObliteration,8,CrucibleOfBattle,8,,,2,3
+2026-12-03,tauShadowsun,Shadowsun,Tau,Xenos,12,6,7558,21,26,0,ExemplarOfTheKauyon,17,DefenderOfTheGreaterGood,17,,,1,3
+2026-12-03,orksWeirdboy,Zapspitta,Orks,Xenos,9,12,200379,35,17,0,PowerVomit,35,WaaaghEnergy,35,,,0,3
+2026-12-03,templChampion,Jaeger,BlackTemplars,Imperial,9,6,5625,20,51,0,HolyDuel,17,MartialSuperiority,17,,,2,3
+2026-12-03,darkaSternguard,Ramus,DarkAngels,Imperial,8,6,7443,21,38,0,SternguardFocus,17,SpecialIssueCombiMelta,17,,,2,3
+2026-12-03,lostaBile,Fabius Bile,TheLostAndTheDamned,Chaos,12,6,5641,20,0,0,PrimeTestSubject,17,DiabolicRegeneration,17,,,2,3
+2026-12-03,lostaFearmonger,Daras,TheLostAndTheDamned,Chaos,7,6,3500,17,0,0,ProclivityForMurder,17,TerrorchemPoison,17,,,1,3
+2026-12-03,votanChampion,Kimm,LeaguesOfVotann,Xenos,9,6,3420,17,6,0,MassDriverAccelerator,8,ModifiedExoarmour,8,,,1,3
+2026-12-03,eldarLhykhis,Lhykhis,Aeldari,Xenos,12,4,4360,18,0,0,EmpyricAmbush,9,WhisperingWeb,9,,,5,3
