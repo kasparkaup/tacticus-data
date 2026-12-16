@@ -57,7 +57,7 @@
         "faction": "Ultramarines",
         "grandAlliance": "Imperial",
         "progressionIndex": 16,
-        "xp": 2809434,
+        "xp": 2810291,
         "xpLevel": 51,
         "rank": 17,
         "abilities": [
@@ -103,7 +103,7 @@
         "faction": "Ultramarines",
         "grandAlliance": "Imperial",
         "progressionIndex": 11,
-        "xp": 151842,
+        "xp": 152104,
         "xpLevel": 33,
         "rank": 11,
         "abilities": [
@@ -324,7 +324,7 @@
             "rarity": "Rare"
           }
         ],
-        "shards": 171,
+        "shards": 211,
         "mythicShards": 0
       },
       {
@@ -428,7 +428,7 @@
         "faction": "DeathGuard",
         "grandAlliance": "Chaos",
         "progressionIndex": 16,
-        "xp": 2551748,
+        "xp": 2552589,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -474,7 +474,7 @@
         "faction": "Necrons",
         "grandAlliance": "Xenos",
         "progressionIndex": 16,
-        "xp": 2583783,
+        "xp": 2584096,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -520,7 +520,7 @@
         "faction": "BloodAngels",
         "grandAlliance": "Imperial",
         "progressionIndex": 12,
-        "xp": 251245,
+        "xp": 251977,
         "xpLevel": 35,
         "rank": 12,
         "abilities": [
@@ -614,7 +614,7 @@
         "faction": "Tau",
         "grandAlliance": "Xenos",
         "progressionIndex": 12,
-        "xp": 246881,
+        "xp": 247177,
         "xpLevel": 35,
         "rank": 12,
         "abilities": [
@@ -756,7 +756,7 @@
         "faction": "BlackLegion",
         "grandAlliance": "Chaos",
         "progressionIndex": 13,
-        "xp": 453580,
+        "xp": 453905,
         "xpLevel": 38,
         "rank": 12,
         "abilities": [
@@ -823,7 +823,7 @@
         ],
         "upgrades": [],
         "items": [],
-        "shards": 456,
+        "shards": 466,
         "mythicShards": 0
       },
       {
@@ -832,7 +832,7 @@
         "faction": "Aeldari",
         "grandAlliance": "Xenos",
         "progressionIndex": 16,
-        "xp": 1427820,
+        "xp": 1428024,
         "xpLevel": 45,
         "rank": 15,
         "abilities": [
@@ -869,7 +869,7 @@
             "rarity": "Mythic"
           }
         ],
-        "shards": 2,
+        "shards": 0,
         "mythicShards": 0
       },
       {
@@ -906,7 +906,7 @@
         "faction": "Orks",
         "grandAlliance": "Xenos",
         "progressionIndex": 15,
-        "xp": 318958,
+        "xp": 319289,
         "xpLevel": 37,
         "rank": 12,
         "abilities": [
@@ -943,7 +943,7 @@
             "rarity": "Legendary"
           }
         ],
-        "shards": 4,
+        "shards": 0,
         "mythicShards": 0
       },
       {
@@ -952,17 +952,17 @@
         "faction": "Orks",
         "grandAlliance": "Xenos",
         "progressionIndex": 15,
-        "xp": 894807,
-        "xpLevel": 42,
+        "xp": 1049985,
+        "xpLevel": 43,
         "rank": 13,
         "abilities": [
           {
             "id": "GrotTank",
-            "level": 42
+            "level": 43
           },
           {
             "id": "KustomForceFieldReworked",
-            "level": 42
+            "level": 43
           }
         ],
         "upgrades": [],
@@ -1047,7 +1047,7 @@
         "faction": "Orks",
         "grandAlliance": "Xenos",
         "progressionIndex": 16,
-        "xp": 1544531,
+        "xp": 1544836,
         "xpLevel": 46,
         "rank": 15,
         "abilities": [
@@ -1086,7 +1086,7 @@
             "rarity": "Mythic"
           }
         ],
-        "shards": 4,
+        "shards": 2,
         "mythicShards": 26
       },
       {
@@ -1095,7 +1095,7 @@
         "faction": "BlackLegion",
         "grandAlliance": "Chaos",
         "progressionIndex": 16,
-        "xp": 2632157,
+        "xp": 2633024,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -1289,7 +1289,7 @@
         "faction": "Aeldari",
         "grandAlliance": "Xenos",
         "progressionIndex": 16,
-        "xp": 2684176,
+        "xp": 2684987,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -1335,7 +1335,7 @@
         "faction": "WorldEaters",
         "grandAlliance": "Chaos",
         "progressionIndex": 11,
-        "xp": 209434,
+        "xp": 209681,
         "xpLevel": 35,
         "rank": 9,
         "abilities": [
@@ -1433,7 +1433,7 @@
         "faction": "Sisterhood",
         "grandAlliance": "Imperial",
         "progressionIndex": 15,
-        "xp": 2507878,
+        "xp": 2508657,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -1479,7 +1479,7 @@
         "faction": "ThousandSons",
         "grandAlliance": "Chaos",
         "progressionIndex": 12,
-        "xp": 294588,
+        "xp": 294905,
         "xpLevel": 36,
         "rank": 12,
         "abilities": [
@@ -1527,7 +1527,7 @@
         "faction": "Orks",
         "grandAlliance": "Xenos",
         "progressionIndex": 16,
-        "xp": 2914648,
+        "xp": 2915510,
         "xpLevel": 51,
         "rank": 17,
         "abilities": [
@@ -1619,7 +1619,7 @@
         "faction": "BlackTemplars",
         "grandAlliance": "Imperial",
         "progressionIndex": 12,
-        "xp": 352561,
+        "xp": 352875,
         "xpLevel": 37,
         "rank": 12,
         "abilities": [
@@ -1859,7 +1859,7 @@
         "faction": "Sisterhood",
         "grandAlliance": "Imperial",
         "progressionIndex": 10,
-        "xp": 24188,
+        "xp": 24197,
         "xpLevel": 26,
         "rank": 9,
         "abilities": [
@@ -2001,7 +2001,7 @@
         "faction": "Genestealers",
         "grandAlliance": "Xenos",
         "progressionIndex": 11,
-        "xp": 45039,
+        "xp": 45071,
         "xpLevel": 29,
         "rank": 9,
         "abilities": [
@@ -2243,7 +2243,7 @@
         "faction": "BloodAngels",
         "grandAlliance": "Imperial",
         "progressionIndex": 12,
-        "xp": 313192,
+        "xp": 313953,
         "xpLevel": 36,
         "rank": 12,
         "abilities": [
@@ -2339,7 +2339,7 @@
         "faction": "ThousandSons",
         "grandAlliance": "Chaos",
         "progressionIndex": 16,
-        "xp": 2618855,
+        "xp": 2619685,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -2690,7 +2690,7 @@
             "rarity": "Legendary"
           }
         ],
-        "shards": 1,
+        "shards": 0,
         "mythicShards": 0
       },
       {
@@ -2749,7 +2749,7 @@
         "faction": "Tau",
         "grandAlliance": "Xenos",
         "progressionIndex": 12,
-        "xp": 246517,
+        "xp": 246824,
         "xpLevel": 35,
         "rank": 12,
         "abilities": [
@@ -3315,8 +3315,8 @@
         "faction": "BlackLegion",
         "grandAlliance": "Chaos",
         "progressionIndex": 9,
-        "xp": 24662,
-        "xpLevel": 26,
+        "xp": 24865,
+        "xpLevel": 27,
         "rank": 6,
         "abilities": [
           {
@@ -3582,7 +3582,7 @@
         "faction": "Ultramarines",
         "grandAlliance": "Imperial",
         "progressionIndex": 12,
-        "xp": 287208,
+        "xp": 287943,
         "xpLevel": 36,
         "rank": 12,
         "abilities": [
@@ -3629,14 +3629,14 @@
         "name": "Isaak",
         "faction": "Genestealers",
         "grandAlliance": "Xenos",
-        "progressionIndex": 9,
-        "xp": 6050,
+        "progressionIndex": 10,
+        "xp": 6061,
         "xpLevel": 20,
         "rank": 6,
         "abilities": [
           {
             "id": "CultDemagogue",
-            "level": 17
+            "level": 18
           },
           {
             "id": "DecoysAndMisdirection",
@@ -3671,7 +3671,7 @@
             "rarity": "Rare"
           }
         ],
-        "shards": 8,
+        "shards": 73,
         "mythicShards": 0
       },
       {
@@ -3746,6 +3746,7 @@
         "upgrades": [
           0,
           1,
+          2,
           3
         ],
         "items": [
@@ -3907,7 +3908,7 @@
         "faction": "SpaceWolves",
         "grandAlliance": "Imperial",
         "progressionIndex": 13,
-        "xp": 278658,
+        "xp": 279399,
         "xpLevel": 36,
         "rank": 12,
         "abilities": [
@@ -4035,7 +4036,7 @@
         "faction": "Tyranids",
         "grandAlliance": "Xenos",
         "progressionIndex": 10,
-        "xp": 7788,
+        "xp": 7826,
         "xpLevel": 21,
         "rank": 6,
         "abilities": [
@@ -4076,7 +4077,7 @@
             "rarity": "Epic"
           }
         ],
-        "shards": 12,
+        "shards": 18,
         "mythicShards": 0
       },
       {
@@ -4085,7 +4086,7 @@
         "faction": "BloodAngels",
         "grandAlliance": "Imperial",
         "progressionIndex": 16,
-        "xp": 2947171,
+        "xp": 2948063,
         "xpLevel": 51,
         "rank": 17,
         "abilities": [
@@ -4353,7 +4354,7 @@
         "faction": "Genestealers",
         "grandAlliance": "Xenos",
         "progressionIndex": 12,
-        "xp": 13426,
+        "xp": 13433,
         "xpLevel": 24,
         "rank": 6,
         "abilities": [
@@ -4550,7 +4551,7 @@
         "faction": "BloodAngels",
         "grandAlliance": "Imperial",
         "progressionIndex": 15,
-        "xp": 2494706,
+        "xp": 2495466,
         "xpLevel": 50,
         "rank": 17,
         "abilities": [
@@ -5258,8 +5259,8 @@
         "name": "Lysander",
         "faction": "AdeptusAstartes",
         "grandAlliance": "Imperial",
-        "progressionIndex": 12,
-        "xp": 12778,
+        "progressionIndex": 13,
+        "xp": 12958,
         "xpLevel": 24,
         "rank": 6,
         "abilities": [
@@ -5298,7 +5299,7 @@
             "rarity": "Epic"
           }
         ],
-        "shards": 25,
+        "shards": 50,
         "mythicShards": 0
       },
       {
@@ -5307,7 +5308,7 @@
         "faction": "AdeptusAstartes",
         "grandAlliance": "Imperial",
         "progressionIndex": 10,
-        "xp": 9299,
+        "xp": 9403,
         "xpLevel": 22,
         "rank": 6,
         "abilities": [
@@ -5800,7 +5801,7 @@
           "id": "I_Defensive_R003",
           "name": "Fine Plated Greaves",
           "level": 1,
-          "amount": 75
+          "amount": 76
         },
         {
           "id": "I_Crit_R011",
@@ -6779,11 +6780,6 @@
           "amount": 1
         },
         {
-          "id": "upgHpL118",
-          "name": "Boon of Khorne",
-          "amount": 3
-        },
-        {
           "id": "upgHpL119",
           "name": "Boon of Slaanesh",
           "amount": 14
@@ -6846,7 +6842,7 @@
         {
           "id": "upgArmR015",
           "name": "Subdermal Plating",
-          "amount": 7
+          "amount": 3
         },
         {
           "id": "upgArmR010",
@@ -6971,7 +6967,7 @@
         {
           "id": "upgHpL106",
           "name": "Kustom Gubbinz",
-          "amount": 2
+          "amount": 6
         },
         {
           "id": "upgHpL103",
@@ -6994,14 +6990,14 @@
           "amount": 10
         },
         {
-          "id": "upgDmgU014",
-          "name": "Combat Stimms",
-          "amount": 1
-        },
-        {
           "id": "upgDmgL204",
           "name": "Ancient Power Cell",
           "amount": 12
+        },
+        {
+          "id": "upgDmgU011",
+          "name": "Divinator Class Auspex",
+          "amount": 1
         },
         {
           "id": "upgArmL204",
@@ -7016,7 +7012,7 @@
         {
           "id": "upgArmU013",
           "name": "Cloak",
-          "amount": 2
+          "amount": 5
         },
         {
           "id": "upgArmU012",
@@ -7031,7 +7027,7 @@
         {
           "id": "upgArmU007",
           "name": "Mutation: Scaly Skin",
-          "amount": 3
+          "amount": 4
         },
         {
           "id": "upgArmU006",
@@ -7041,7 +7037,7 @@
         {
           "id": "upgArmU005",
           "name": "Ceramite Lump",
-          "amount": 12
+          "amount": 6
         },
         {
           "id": "upgArmU001",
@@ -7154,6 +7150,11 @@
           "amount": 1
         },
         {
+          "id": "upgArmE004C",
+          "name": "Ceramite Sheet",
+          "amount": 1
+        },
+        {
           "id": "upgDmgC005",
           "name": "Ballistics Data",
           "amount": 1
@@ -7219,6 +7220,11 @@
           "amount": 2
         },
         {
+          "id": "upgArmC012",
+          "name": "Metal Joints",
+          "amount": 1
+        },
+        {
           "id": "upgArmC006",
           "name": "Rebreather",
           "amount": 1
@@ -7236,7 +7242,7 @@
         {
           "id": "upgArmC002",
           "name": "Fine Purity Seal",
-          "amount": 6
+          "amount": 1
         },
         {
           "id": "upgArmC001",
@@ -7266,7 +7272,7 @@
         {
           "id": "upgDmgE004",
           "name": "Bionic Neural Pathways",
-          "amount": 27
+          "amount": 21
         },
         {
           "id": "upgDmgE005",
@@ -7282,6 +7288,11 @@
           "id": "upgDmgE010",
           "name": "Warp Locus",
           "amount": 2
+        },
+        {
+          "id": "upgHpC010",
+          "name": "Mutation: Warped Muscles",
+          "amount": 1
         },
         {
           "id": "upgHpC016",
@@ -7376,12 +7387,17 @@
         {
           "id": "upgHpC002",
           "name": "Minor Bionic Enhancement",
-          "amount": 1
+          "amount": 2
         },
         {
           "id": "upgHpC005",
           "name": "The Silver Aquila",
           "amount": 10
+        },
+        {
+          "id": "upgHpC006",
+          "name": "Standard-Issue Tourniquet",
+          "amount": 2
         },
         {
           "id": "upgHpC004",
@@ -7428,7 +7444,7 @@
         {
           "id": "necroWarden",
           "name": "Makhotep Shards",
-          "amount": 171
+          "amount": 211
         },
         {
           "id": "necroDestroyer",
@@ -7448,7 +7464,7 @@
         {
           "id": "eldarAutarch",
           "name": "Aethana Shards",
-          "amount": 2
+          "amount": 0
         },
         {
           "id": "eldarFarseer",
@@ -7508,12 +7524,12 @@
         {
           "id": "orksKillaKan",
           "name": "Snappawrecka Shards",
-          "amount": 4
+          "amount": 0
         },
         {
           "id": "orksRuntherd",
           "name": "Snotflogga Shards",
-          "amount": 4
+          "amount": 2
         },
         {
           "id": "deathBlightlord",
@@ -7563,7 +7579,7 @@
         {
           "id": "astraOrdnanceBattery",
           "name": "Malleus Rocket Launcher Shards",
-          "amount": 456
+          "amount": 466
         },
         {
           "id": "necroOverlord",
@@ -7623,7 +7639,7 @@
         {
           "id": "ultraCalgar",
           "name": "Calgar Shards",
-          "amount": 1
+          "amount": 0
         },
         {
           "id": "thousAhriman",
@@ -7718,7 +7734,7 @@
         {
           "id": "tyranParasite",
           "name": "Parasite of Mortrex Shards",
-          "amount": 12
+          "amount": 18
         },
         {
           "id": "astraPrimarisPsy",
@@ -7753,7 +7769,7 @@
         {
           "id": "adeptCelestine",
           "name": "Celestine Shards",
-          "amount": 321
+          "amount": 326
         },
         {
           "id": "worldTerminator",
@@ -7858,7 +7874,7 @@
         {
           "id": "genesPrimus",
           "name": "Isaak Shards",
-          "amount": 8
+          "amount": 73
         },
         {
           "id": "custoVexilusPraetor",
@@ -8033,7 +8049,7 @@
         {
           "id": "astarLysander",
           "name": "Lysander Shards",
-          "amount": 25
+          "amount": 50
         },
         {
           "id": "astarEradicator",
@@ -8137,32 +8153,22 @@
         {
           "id": "xpRare",
           "rarity": "Rare",
-          "amount": 23
+          "amount": 24
         },
         {
           "id": "xpCommon",
           "rarity": "Common",
-          "amount": 13
+          "amount": 16
         },
         {
           "id": "xpUncommon",
           "rarity": "Uncommon",
-          "amount": 9
+          "amount": 15
         },
         {
           "id": "xpEpic",
           "rarity": "Epic",
-          "amount": 7
-        },
-        {
-          "id": "xpMythic",
-          "rarity": "Mythic",
           "amount": 1
-        },
-        {
-          "id": "xpLegendary",
-          "rarity": "Legendary",
-          "amount": 6
         }
       ],
       "abilityBadges": {
@@ -8170,7 +8176,7 @@
           {
             "name": "Common Imperial Badges",
             "rarity": "Common",
-            "amount": 123
+            "amount": 128
           },
           {
             "name": "Uncommon Imperial Badges",
@@ -8185,7 +8191,7 @@
           {
             "name": "Epic Imperial Badges",
             "rarity": "Epic",
-            "amount": 207
+            "amount": 208
           },
           {
             "name": "Legendary Imperial Badges",
@@ -8202,17 +8208,17 @@
           {
             "name": "Common Xenos Badges",
             "rarity": "Common",
-            "amount": 42
+            "amount": 47
           },
           {
             "name": "Uncommon Xenos Badges",
             "rarity": "Uncommon",
-            "amount": 4
+            "amount": 8
           },
           {
             "name": "Rare Xenos Badges",
             "rarity": "Rare",
-            "amount": 183
+            "amount": 182
           },
           {
             "name": "Epic Xenos Badges",
@@ -8222,7 +8228,7 @@
           {
             "name": "Legendary Xenos Badges",
             "rarity": "Legendary",
-            "amount": 164
+            "amount": 158
           },
           {
             "name": "Mythic Xenos Badges",
@@ -8272,7 +8278,7 @@
         {
           "name": "Xenos Components",
           "grandAlliance": "Xenos",
-          "amount": 2395
+          "amount": 2397
         },
         {
           "name": "Chaos Components",
@@ -8289,7 +8295,7 @@
         {
           "name": "Uncommon Forge Badges",
           "rarity": "Uncommon",
-          "amount": 991
+          "amount": 992
         },
         {
           "name": "Rare Forge Badges",
@@ -8500,8 +8506,8 @@
             },
             {
               "battleIndex": 21,
-              "attemptsLeft": 9,
-              "attemptsUsed": 1
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 22,
@@ -8730,8 +8736,8 @@
             },
             {
               "battleIndex": 67,
-              "attemptsLeft": 1,
-              "attemptsUsed": 9
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 68,
@@ -8872,8 +8878,8 @@
             },
             {
               "battleIndex": 18,
-              "attemptsLeft": 5,
-              "attemptsUsed": 5
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 19,
@@ -9968,13 +9974,13 @@
             },
             {
               "battleIndex": 5,
-              "attemptsLeft": 10,
-              "attemptsUsed": 0
+              "attemptsLeft": 5,
+              "attemptsUsed": 5
             },
             {
               "battleIndex": 6,
-              "attemptsLeft": 8,
-              "attemptsUsed": 2
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 7,
@@ -10203,8 +10209,8 @@
             },
             {
               "battleIndex": 52,
-              "attemptsLeft": 10,
-              "attemptsUsed": 0
+              "attemptsLeft": 4,
+              "attemptsUsed": 6
             },
             {
               "battleIndex": 53,
@@ -10223,8 +10229,8 @@
             },
             {
               "battleIndex": 56,
-              "attemptsLeft": 6,
-              "attemptsUsed": 4
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 57,
@@ -10233,8 +10239,8 @@
             },
             {
               "battleIndex": 58,
-              "attemptsLeft": 1,
-              "attemptsUsed": 9
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 59,
@@ -10630,8 +10636,8 @@
             },
             {
               "battleIndex": 60,
-              "attemptsLeft": 9,
-              "attemptsUsed": 1
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 61,
@@ -11032,8 +11038,8 @@
             },
             {
               "battleIndex": 63,
-              "attemptsLeft": 10,
-              "attemptsUsed": 0
+              "attemptsLeft": 4,
+              "attemptsUsed": 6
             },
             {
               "battleIndex": 64,
@@ -11194,8 +11200,8 @@
             },
             {
               "battleIndex": 18,
-              "attemptsLeft": 1,
-              "attemptsUsed": 9
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 19,
@@ -11384,8 +11390,8 @@
             },
             {
               "battleIndex": 56,
-              "attemptsLeft": 3,
-              "attemptsUsed": 7
+              "attemptsLeft": 10,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 57,
@@ -11661,8 +11667,8 @@
             },
             {
               "battleIndex": 34,
-              "attemptsLeft": 6,
-              "attemptsUsed": 0
+              "attemptsLeft": 4,
+              "attemptsUsed": 2
             },
             {
               "battleIndex": 35,
@@ -11728,8 +11734,8 @@
             },
             {
               "battleIndex": 5,
-              "attemptsLeft": 1,
-              "attemptsUsed": 5
+              "attemptsLeft": 0,
+              "attemptsUsed": 6
             },
             {
               "battleIndex": 6,
@@ -11985,8 +11991,8 @@
             },
             {
               "battleIndex": 14,
-              "attemptsLeft": 3,
-              "attemptsUsed": 3
+              "attemptsLeft": 6,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 15,
@@ -12055,8 +12061,8 @@
             },
             {
               "battleIndex": 28,
-              "attemptsLeft": 6,
-              "attemptsUsed": 0
+              "attemptsLeft": 0,
+              "attemptsUsed": 6
             },
             {
               "battleIndex": 29,
@@ -12075,8 +12081,8 @@
             },
             {
               "battleIndex": 32,
-              "attemptsLeft": 5,
-              "attemptsUsed": 1
+              "attemptsLeft": 6,
+              "attemptsUsed": 0
             },
             {
               "battleIndex": 33,
@@ -12731,8 +12737,8 @@
             },
             {
               "battleIndex": 36,
-              "attemptsLeft": 1,
-              "attemptsUsed": 5
+              "attemptsLeft": 0,
+              "attemptsUsed": 6
             },
             {
               "battleIndex": 37,
@@ -12913,8 +12919,8 @@
             },
             {
               "battleIndex": 30,
-              "attemptsLeft": 6,
-              "attemptsUsed": 0
+              "attemptsLeft": 0,
+              "attemptsUsed": 6
             },
             {
               "battleIndex": 31,
@@ -13183,9 +13189,9 @@
       ],
       "arena": {
         "tokens": {
-          "current": 12,
+          "current": 15,
           "max": 15,
-          "nextTokenInSeconds": 5882,
+          "nextTokenInSeconds": 0,
           "regenDelayInSeconds": 9600
         }
       },
@@ -13205,9 +13211,9 @@
       },
       "onslaught": {
         "tokens": {
-          "current": 1,
+          "current": 2,
           "max": 3,
-          "nextTokenInSeconds": 45596,
+          "nextTokenInSeconds": 49081,
           "regenDelayInSeconds": 57600
         }
       },
@@ -13215,7 +13221,7 @@
         "tokens": {
           "current": 1,
           "max": 2,
-          "nextTokenInSeconds": 19817,
+          "nextTokenInSeconds": 8903,
           "regenDelayInSeconds": 43200
         }
       },
@@ -16106,7 +16112,7 @@
           "currentPoints": 14829,
           "currentCurrency": 65,
           "currentShards": 30,
-          "currentClaimedChestIndex": 20,
+          "currentClaimedChestIndex": 21,
           "currentEvent": null
         },
         {
@@ -19009,7 +19015,7 @@
           "currentPoints": 16570,
           "currentCurrency": 340,
           "currentShards": 0,
-          "currentClaimedChestIndex": 20,
+          "currentClaimedChestIndex": 21,
           "currentEvent": null
         },
         {
@@ -21886,6 +21892,15 @@
                   "encounterPoints": 46
                 },
                 {
+                  "objectivesCleared": [
+                    0,
+                    1,
+                    3
+                  ],
+                  "highScore": 55,
+                  "encounterPoints": 55
+                },
+                {
                   "objectivesCleared": [],
                   "highScore": 0,
                   "encounterPoints": 0
@@ -21893,16 +21908,16 @@
               ]
             }
           ],
-          "currentPoints": 14690,
-          "currentCurrency": 360,
-          "currentShards": 100,
-          "currentClaimedChestIndex": 20,
+          "currentPoints": 14931,
+          "currentCurrency": 315,
+          "currentShards": 5,
+          "currentClaimedChestIndex": 21,
           "currentEvent": {
             "run": 2,
             "tokens": {
-              "current": 8,
+              "current": 12,
               "max": 12,
-              "nextTokenInSeconds": 4764,
+              "nextTokenInSeconds": 0,
               "regenDelayInSeconds": 10800
             },
             "hasUsedAdForExtraTokenToday": true,
@@ -24773,16 +24788,16 @@
           "currentPoints": 12530,
           "currentCurrency": 110,
           "currentShards": 0,
-          "currentClaimedChestIndex": 20,
+          "currentClaimedChestIndex": 21,
           "currentEvent": null
         }
       ]
     }
   },
   "metaData": {
-    "configHash": "4ee5c8f1e71f621cd2cb32a8a9f06654",
+    "configHash": "fc79b87a4618f8a946bf8167e9339260",
     "apiKeyExpiresOn": null,
-    "lastUpdatedOn": 1797380517,
+    "lastUpdatedOn": 1797434632,
     "scopes": [
       "Player"
     ]
